@@ -1,0 +1,52 @@
+.container {
+  width: 600px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* 🔍 Search Row */
+.search-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-row input {
+  flex: 1;
+  padding: 10px;
+}
+
+.search-row button {
+  padding: 10px 15px;
+}
+
+/* ➕ Form Row */
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-row input {
+  flex: 1;
+  padding: 10px;
+}
+
+.form-row button {
+  padding: 10px 15px;
+  background: green;
+  color: white;
+  border: none;
+}
+
+/* 📋 Contact Card */
+.contact {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f1f1;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
